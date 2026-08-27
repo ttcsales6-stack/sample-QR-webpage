@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Touch Tell Distributors</title>
+
+  <!-- Font Awesome is only used for familiar brand/service icons. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="phone-page">
+
+    <header class="profile-card">
+      <img class="profile-logo" src="assets/logo.svg" alt="Touch Tell Distributors logo">
+      <h1>Touch Tell Distributors</h1>
+      <p>Smart Store QR</p>
+      <div class="hours">
+        <i class="fa-regular fa-clock"></i>
+        <span>Mon–Sat · 9:00 AM–6:00 PM</span>
+      </div>
+    </header>
+
+    <section class="quick-grid" aria-label="Store links">
+
+      <a class="tile" href="https://www.ttcvape.com/" target="_blank" rel="noopener">
+        <span class="icon website"><i class="fa-solid fa-globe"></i></span>
+        <span class="label">Website</span>
+      </a>
+
+      <a class="tile" href="https://wa.me/19724005359" target="_blank" rel="noopener">
+        <span class="icon whatsapp"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="label">WhatsApp</span>
+      </a>
+
+      <!-- Replace # with your Instagram URL when ready -->
+      <a class="tile" href="#" data-coming-soon="Instagram">
+        <span class="icon instagram"><i class="fa-brands fa-instagram"></i></span>
+        <span class="label">Instagram</span>
+      </a>
+
+      <!-- Replace # with your Facebook URL when ready -->
+      <a class="tile" href="#" data-coming-soon="Facebook">
+        <span class="icon facebook"><i class="fa-brands fa-facebook-f"></i></span>
+        <span class="label">Facebook</span>
+      </a>
+
+      <!-- Replace # with your TikTok URL when ready -->
+      <a class="tile" href="#" data-coming-soon="TikTok">
+        <span class="icon tiktok"><i class="fa-brands fa-tiktok"></i></span>
+        <span class="label">TikTok</span>
+      </a>
+
+      <a class="tile" href="tel:+19724005359">
+        <span class="icon call"><i class="fa-solid fa-phone"></i></span>
+        <span class="label">Call</span>
+      </a>
+
+      <!-- Replace # with your Google Maps location URL -->
+      <a class="tile" href="#" data-coming-soon="Location">
+        <span class="icon location"><i class="fa-solid fa-location-dot"></i></span>
+        <span class="label">Location</span>
+      </a>
+
+      <!-- Replace # with your Google review URL -->
+      <a class="tile" href="#" data-coming-soon="Reviews">
+        <span class="icon reviews"><i class="fa-solid fa-star"></i></span>
+        <span class="label">Reviews</span>
+      </a>
+
+      <a class="tile" href="https://wa.me/19724005359?text=Hello%2C%20I%20need%20help."
+         target="_blank" rel="noopener">
+        <span class="icon support"><i class="fa-solid fa-headset"></i></span>
+        <span class="label">Help</span>
+      </a>
+
+      <!-- Replace # with your Apple App Store URL -->
+      <a class="tile" href="#" data-coming-soon="iPhone App">
+        <span class="icon apple"><i class="fa-brands fa-apple"></i></span>
+        <span class="label">iPhone App</span>
+      </a>
+
+      <!-- Replace # with your Google Play URL -->
+      <a class="tile" href="#" data-coming-soon="Android App">
+        <span class="icon android"><i class="fa-brands fa-google-play"></i></span>
+        <span class="label">Android App</span>
+      </a>
+
+      <button class="tile share" type="button" id="shareButton">
+        <span class="icon share-icon"><i class="fa-solid fa-share-nodes"></i></span>
+        <span class="label">Share</span>
+      </button>
+
+    </section>
+
+    <p class="footer-note">Tap any icon to connect with us.</p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
