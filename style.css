@@ -9,31 +9,24 @@
 
 *{box-sizing:border-box}
 
-html,body{
-  margin:0;
-  min-height:100%;
-}
+html,body{margin:0;min-height:100%}
 
 body{
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
   color:var(--text);
-  background:
-    radial-gradient(circle at 50% -10%, #ffffff 0, #f7f9fc 34%, var(--page) 75%);
+  background:radial-gradient(circle at 50% -10%,#fff 0,#f7f9fc 34%,var(--page) 75%);
 }
 
 a{color:inherit}
 
 .phone-page{
-  width:min(100%, 470px);
+  width:min(100%,470px);
   min-height:100vh;
   margin:0 auto;
   padding:28px 18px 36px;
 }
 
-.profile-card{
-  text-align:center;
-  margin-bottom:24px;
-}
+.profile-card{text-align:center;margin-bottom:24px}
 
 .profile-logo{
   width:104px;
@@ -52,11 +45,7 @@ a{color:inherit}
   letter-spacing:-.4px;
 }
 
-.profile-card p{
-  margin:0;
-  color:var(--muted);
-  font-size:14px;
-}
+.profile-card p{margin:0;color:var(--muted);font-size:14px}
 
 .hours{
   width:max-content;
@@ -86,7 +75,6 @@ a{color:inherit}
   appearance:none;
   font:inherit;
   cursor:pointer;
-
   min-height:120px;
   padding:14px 8px 12px;
   display:flex;
@@ -94,16 +82,13 @@ a{color:inherit}
   align-items:center;
   justify-content:center;
   gap:10px;
-
   background:var(--card);
   border-radius:17px;
   box-shadow:var(--shadow);
-  transition:transform .16s ease, box-shadow .16s ease;
+  transition:transform .16s ease,box-shadow .16s ease;
 }
 
-.tile:active{
-  transform:scale(.97);
-}
+.tile:active{transform:scale(.97)}
 
 @media (hover:hover){
   .tile:hover{
@@ -147,8 +132,30 @@ a{color:inherit}
 .android{background:linear-gradient(145deg,#00a173,#0d7d5c)}
 .share-icon{background:linear-gradient(145deg,#64748b,#475569)}
 
+.address-card{
+  margin-top:18px;
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:15px;
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 6px 18px rgba(31,42,68,.08);
+  color:#4f586b;
+}
+
+.address-card > i{
+  margin-top:2px;
+  color:#e53935;
+  font-size:20px;
+}
+
+.address-card strong,.address-card span{display:block}
+.address-card strong{font-size:13px;color:#2d3547;margin-bottom:3px}
+.address-card span{font-size:12px;line-height:1.45}
+
 .footer-note{
-  margin:25px 0 0;
+  margin:22px 0 0;
   text-align:center;
   color:#8b94a5;
   font-size:12px;
@@ -172,10 +179,7 @@ a{color:inherit}
   transition:.2s ease;
 }
 
-.toast.show{
-  opacity:1;
-  transform:translate(-50%,0);
-}
+.toast.show{opacity:1;transform:translate(-50%,0)}
 
 @media (max-width:360px){
   .phone-page{padding-left:12px;padding-right:12px}

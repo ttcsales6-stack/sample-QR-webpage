@@ -29,7 +29,5 @@ document.getElementById("shareButton").addEventListener("click", async () => {
       await navigator.clipboard.writeText(window.location.href);
       showToast("Page link copied.");
     }
-  }catch(error){
-    // User may cancel the share sheet; no error message is necessary.
-  }
+  }catch(error){}
 });
